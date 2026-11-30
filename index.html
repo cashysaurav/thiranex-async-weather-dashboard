@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather Dashboard | Saurav Kumar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="dashboard-container">
+    <header class="dashboard-header">
+      <h1>Live Weather Dashboard</h1>
+      <p>Asynchronous JavaScript &amp; RESTful API Integration</p>
+    </header>
+
+    <!-- City Search Form -->
+    <form id="search-form" class="search-form">
+      <input 
+        type="text" 
+        id="city-input" 
+        placeholder="Enter city name (e.g., Delhi, Mumbai, London)..." 
+        required 
+        autocomplete="off"
+      >
+      <button type="submit" id="search-btn">Search</button>
+    </form>
+
+    <!-- Loading & Error States -->
+    <div id="status-message" class="status-msg hidden" role="status"></div>
+
+    <!-- Weather Metrics Display Card -->
+    <section id="weather-card" class="weather-card hidden" aria-live="polite">
+      <div class="location-info">
+        <h2 id="city-name">--</h2>
+        <span id="country-name" class="badge">--</span>
+      </div>
+
+      <div class="main-temp">
+        <span id="temperature">--</span><span class="unit">&deg;C</span>
+        <p id="weather-condition" class="condition">--</p>
+      </div>
+
+      <div class="metrics-grid">
+        <div class="metric-box">
+          <span class="metric-label">Humidity</span>
+          <span id="humidity" class="metric-value">--%</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Wind Speed</span>
+          <span id="wind-speed" class="metric-value">-- km/h</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-label">Coordinates</span>
+          <span id="coordinates" class="metric-value">--</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="dashboard-footer">
+      <p>Engineered by Saurav Kumar | Thiranex Web Development Internship</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
