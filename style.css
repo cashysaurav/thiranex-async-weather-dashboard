@@ -1,0 +1,194 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem 1rem;
+}
+
+.dashboard-container {
+  background-color: rgba(30, 41, 59, 0.95);
+  width: 100%;
+  max-width: 520px;
+  border-radius: 16px;
+  padding: 2rem;
+  border: 1px solid #334155;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.45);
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-header h1 {
+  font-size: 1.7rem;
+  color: #38bdf8;
+}
+
+.dashboard-header p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-top: 0.3rem;
+}
+
+.search-form {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+
+#city-input {
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  border: 1px solid #475569;
+  background-color: #0f172a;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+#city-input:focus {
+  outline: 2px solid #38bdf8;
+  border-color: transparent;
+}
+
+#search-btn {
+  background-color: #0284c7;
+  color: #ffffff;
+  border: none;
+  padding: 0.8rem 1.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#search-btn:hover {
+  background-color: #0369a1;
+}
+
+.status-msg {
+  text-align: center;
+  padding: 0.9rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.status-msg.loading {
+  background-color: rgba(56, 189, 248, 0.15);
+  color: #38bdf8;
+  border: 1px solid rgba(56, 189, 248, 0.3);
+}
+
+.status-msg.error {
+  background-color: rgba(239, 68, 68, 0.15);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
+.hidden {
+  display: none;
+}
+
+.weather-card {
+  background-color: #0f172a;
+  border-radius: 12px;
+  padding: 1.5rem;
+  border: 1px solid #334155;
+}
+
+.location-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.location-info h2 {
+  font-size: 1.4rem;
+  color: #f8fafc;
+}
+
+.badge {
+  background-color: #1e293b;
+  color: #38bdf8;
+  padding: 0.25rem 0.7rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  border: 1px solid #334155;
+}
+
+.main-temp {
+  text-align: center;
+  padding: 1rem 0 1.5rem;
+  border-bottom: 1px solid #1e293b;
+}
+
+#temperature {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+.unit {
+  font-size: 1.5rem;
+  color: #94a3b8;
+  vertical-align: super;
+}
+
+.condition {
+  color: #cbd5e1;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.metric-box {
+  background-color: #1e293b;
+  padding: 0.85rem 0.5rem;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.metric-label {
+  display: block;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  margin-bottom: 0.35rem;
+}
+
+.metric-value {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.dashboard-footer {
+  margin-top: 1.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+@media (max-width: 450px) {
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+}
